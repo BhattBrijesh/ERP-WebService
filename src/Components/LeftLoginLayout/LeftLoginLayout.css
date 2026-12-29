@@ -1,0 +1,147 @@
+.leftLoginContainer {
+  background-image: url("/Mask group.png");
+  background-repeat: no-repeat;
+  background-size: cover;
+  height: 100dvh;
+  width: 55%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 10px 20px;
+  overflow-y: auto;
+  gap: 12px;
+  box-sizing: border-box;
+}
+
+.leftLoginContainer .headingContainer {
+  width: auto;
+  max-width: 90%;
+  height: auto;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  color: white;
+  flex-wrap: wrap;
+}
+
+.leftLoginContainer .headingContainer h1 {
+  font-family: "Roboto", sans-serif;
+  font-weight: 600;
+  font-size: 30px;
+  line-height: 33px;
+  letter-spacing: 0%;
+  text-align: center;
+  margin: 0;
+}
+
+.leftLoginContainer .headingContainer .dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background-color: #fea501;
+  flex-shrink: 0;
+}
+
+.leftLoginContainer .paraContainer p {
+  font-family: "Roboto", sans-serif;
+  font-weight: 500;
+  font-size: 15px;
+  line-height: 24px;
+  letter-spacing: 0%;
+  text-align: center;
+  color: rgba(255, 255, 255, 0.7);
+  width: 100%;
+  max-width: 523px;
+  height: auto;
+  margin: 20px auto 0;
+}
+
+.leftLoginContainer .imageContainer {
+  padding: 20px;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+}
+
+.leftLoginContainer .imageContainer img {
+  width: 100%;
+  max-width: 601px;
+  height: auto;
+  max-height: 40vh;
+  object-fit: contain;
+  opacity: 0.9;
+}
+
+.leftLoginContainer .leftLoginIconSection {
+  display: flex;
+  align-items: center;
+  justify-content: space-evenly;
+  flex-wrap: wrap;
+  gap: 50px;
+  width: 100%;
+}
+
+.leftLoginContainer .leftLoginIconSection .iconsection {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.leftLoginContainer .leftLoginIconSection .iconsection h2 {
+  font-family: "Roboto", sans-serif;
+  font-weight: 600;
+  font-size: 17px;
+  line-height: 24px;
+  letter-spacing: 0%;
+  text-align: center;
+  color: rgba(255, 255, 255, 0.8);
+  margin: 0;
+}
+
+@media (max-width: 1100px) {
+  .leftLoginContainer .leftLoginIconSection {
+    gap: 40px;
+  }
+
+  .leftLoginContainer .leftLoginIconSection .iconsection h2 {
+    font-size: 13px;
+  }
+
+  .leftLoginContainer .imageContainer img {
+    max-width: 601px;
+    max-height: 35vh;
+  }
+}
+
+@media (max-width: 1070px) {
+  .leftLoginContainer {
+    width: 50%;
+    padding: 20px;
+    gap: 20px;
+  }
+
+  .leftLoginContainer .imageContainer img {
+    max-width: 410px;
+    max-height: 32vh;
+  }
+
+  .leftLoginContainer .paraContainer p {
+    padding: 0 50px;
+  }
+
+  .leftLoginContainer .headingContainer h1 {
+    font-size: 25px;
+  }
+
+  .leftLoginContainer .leftLoginIconSection {
+    gap: 30px;
+  }
+}
+
+@media (max-width: 1000px) {
+  .leftLoginContainer {
+    display: none;
+  }
+}

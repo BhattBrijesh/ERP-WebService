@@ -1,0 +1,92 @@
+@use '@/css-config/mixins.scss' as *;
+
+.textBox {
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  flex-direction: column;
+  width: 435px;
+  padding-bottom: 20px;
+  input {
+    @include xxs {
+      width: 90%;
+    }
+  }
+}
+
+.textBox label {
+  font-family: 'Roboto', sans-serif;
+  font-weight: 600;
+  /* font-style: SemiBold; */
+  font-size: 15px;
+  line-height: 24px;
+  letter-spacing: 0%;
+  color: rgba(76, 76, 78, 1);
+  /* left: 1306px; */
+}
+
+.inputBox {
+  width: 100%;
+  min-height: 46px;
+  position: relative;
+}
+
+.inputBox .firstImg {
+  position: absolute;
+  top: 10px;
+  left: 5px;
+  margin-right: 15px;
+  margin-left: 8px;
+  width: 17px;
+  height: 17px;
+
+  @include xxs {
+    left: 2px;
+  }
+}
+
+/* .inputBox .eye {
+  right: -5px;
+  left: auto;
+  cursor: pointer;
+} */
+
+.inputBox .showError {
+  position: static;
+  margin: 5px 0 0; /* 5px below the input, NO bottom margin */
+  color: red;
+  font-family: 'Roboto', sans-serif;
+  font-weight: 400;
+  font-size: 12px;
+  line-height: 14px;
+  text-align: start;
+}
+
+.textBox input {
+  width: 100%;
+  border-radius: 10px;
+  padding: 10px;
+  outline: none;
+  border: 2px solid rgba(235, 235, 240, 0.7);
+  padding-left: 39px;
+  padding-right: 30px;
+}
+
+@media (max-width: 467px) {
+  .textBox {
+    width: 402px;
+  }
+}
+
+@media (max-width: 375px) {
+  .textBox {
+    width: 340px;
+  }
+}
+
+@media (max-width: 320px) {
+  .textBox {
+    width: 317px;
+    padding-inline: 10px;
+  }
+}

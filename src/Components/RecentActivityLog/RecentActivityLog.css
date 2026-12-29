@@ -1,0 +1,187 @@
+.recentActivityLog {
+  width: 100%;
+  background: #fff;
+  border: 1px solid rgba(226, 232, 240, 1);
+  border-radius: 12px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.recentActivityLog .recentActivityHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px;
+  width: 100%;
+  min-height: 60px;
+  padding: 16px 20px;
+  border-bottom: 1px solid rgba(241, 245, 249, 1);
+  background-color: #fff;
+}
+
+.recentActivityHeader .recentHeaderLeftContainer {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.recentActivityHeader .recentHeaderLeftContainer h3 {
+  margin: 0;
+  font-family: "Roboto", sans-serif;
+  font-weight: 700;
+  font-size: 16px;
+  line-height: 1.2;
+  color: rgba(7, 22, 62, 1);
+}
+
+.recentActivityHeader .recentHeaderLeftContainer span {
+  background-color: rgba(224, 242, 254, 1);
+  border-radius: 99px;
+  padding: 4px 10px;
+  font-family: "Roboto", sans-serif;
+  font-weight: 600;
+  font-size: 13px;
+  line-height: 1.2;
+  color: rgba(3, 105, 161, 1);
+  white-space: nowrap;
+}
+
+.recentActivityHeader .recentHeaderRightContainer {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+}
+
+.recentHeaderRightContainer img {
+  width: 14px;
+  height: 14px;
+}
+
+.recentActivityHeader .recentHeaderRightContainer p {
+  margin: 0;
+  font-family: "Roboto", sans-serif;
+  font-weight: 500;
+  font-size: 13px;
+  color: rgba(100, 116, 139, 1);
+}
+
+/* ---------- table (desktop) ---------- */
+.recentActivityLog .recentActivityHeadings {
+  width: 100%;
+  border-collapse: collapse;
+  table-layout: fixed;
+}
+
+.recentActivityHeadings thead {
+  background-color: rgba(248, 250, 252, 1);
+  border-bottom: 1px solid rgba(226, 232, 240, 1);
+}
+
+.recentActivityHeadings th {
+  padding: 12px 20px;
+  font-family: "Roboto", sans-serif;
+  font-weight: 500;
+  font-size: 12px;
+  line-height: 1.2;
+  text-transform: uppercase;
+  text-align: left;
+  color: rgba(100, 116, 139, 1);
+}
+
+.recentActivityHeadings th:nth-child(1) {
+  width: 16%;
+}
+.recentActivityHeadings th:nth-child(2) {
+  width: 21%;
+}
+.recentActivityHeadings th:nth-child(3) {
+  width: 31%;
+}
+.recentActivityHeadings th:nth-child(4) {
+  width: 18%;
+}
+.recentActivityHeadings th:nth-child(5) {
+  width: 14%;
+}
+
+.recentActivityHeadings td {
+  padding: 13px 20px;
+  font-family: "Roboto", sans-serif;
+  font-size: 13px;
+  line-height: 1.4;
+  color: rgba(7, 22, 62, 1);
+  text-align: left;
+  vertical-align: middle;
+  overflow-wrap: anywhere;
+  border-bottom: 1px solid rgba(241, 245, 249, 1);
+}
+
+.recentActivityHeadings tbody tr:last-child td {
+  border-bottom: none;
+}
+
+.recentActivityHeadings td img {
+  width: 28px;
+  height: 28px;
+  object-fit: contain;
+  vertical-align: middle;
+  margin-right: 8px;
+}
+
+@media (max-width: 1200px) {
+  .recentActivityHeadings th,
+  .recentActivityHeadings td {
+    padding-left: 12px;
+    padding-right: 12px;
+  }
+}
+
+@media (max-width: 900px) {
+  .recentActivityHeadings,
+  .recentActivityHeadings tbody,
+  .recentActivityHeadings tr,
+  .recentActivityHeadings td {
+    display: block;
+    width: 100%;
+  }
+
+  .recentActivityHeadings thead {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip: rect(0 0 0 0);
+  }
+
+  .recentActivityHeadings tbody tr {
+    padding: 12px 16px;
+    border-bottom: 1px solid rgba(241, 245, 249, 1);
+  }
+
+  .recentActivityHeadings tbody tr:last-child {
+    border-bottom: none;
+  }
+
+  .recentActivityHeadings td {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 6px 0;
+    border-bottom: none;
+    text-align: right;
+  }
+
+  .recentActivityHeadings td::before {
+    content: attr(data-label);
+    flex-shrink: 0;
+    font-weight: 500;
+    font-size: 11px;
+    text-transform: uppercase;
+    text-align: left;
+    color: rgba(100, 116, 139, 1);
+  }
+}

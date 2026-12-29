@@ -1,0 +1,22 @@
+.loginBtn {
+  font-family: 'Roboto', sans-serif;
+  font-weight: 600;
+  font-size: 16px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  text-align: center;
+  vertical-align: middle;
+  color: rgba(255, 255, 255, 1);
+  width: 435px;
+  height: 40px;
+  border-radius: 10px;
+  border: none;
+  background-color: #fea501;
+  cursor: pointer;
+}
+
+@media (max-width: 467px) {
+  .loginBtn {
+    width: 402px;
+  }
+}

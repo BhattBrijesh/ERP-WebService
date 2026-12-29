@@ -1,0 +1,86 @@
+.totalContainer {
+  width: 100%;
+  min-height: 132px;
+  height: auto;
+  border-radius: 12px;
+  padding: 12px 20px 15px 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 12px;
+  background-color: #fff;
+  box-shadow: 0px 4px 10px 0px rgba(0, 0, 0, 0.0196);
+}
+
+.totalContainer .totalTitle {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  width: 100%;
+  min-height: 40px;
+}
+
+.totalContainer .totalTitle h3 {
+  margin: 0;
+  font-family: "Roboto", sans-serif;
+  font-weight: 500;
+  font-size: 15px;
+  line-height: 1.2;
+  color: rgba(100, 116, 139, 1);
+}
+
+.totalTitle .imgContainer {
+  width: 40px;
+  height: 40px;
+  flex-shrink: 0;
+  border-radius: 50%;
+  background-color: rgba(255, 239, 213, 1);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.totalTitle .imgContainer img {
+  width: 20px;
+  height: 20px;
+}
+
+.totalContainer .totalData {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.totalData .totalNumber {
+  font-family: "Roboto", sans-serif;
+  font-weight: 700;
+  font-size: clamp(24px, 2vw, 28px);
+  line-height: 1.2;
+  color: rgba(7, 22, 62, 1);
+}
+
+.totalData .totalActivity {
+  display: flex;
+  flex-wrap: wrap;
+  column-gap: 24px;
+  row-gap: 4px;
+}
+
+.totalActivity .active,
+.totalActivity .pending {
+  font-family: "Roboto", sans-serif;
+  font-weight: 500;
+  font-size: 14px;
+  line-height: 1.2;
+  white-space: nowrap;
+}
+
+.totalActivity .active {
+  color: rgba(16, 185, 129, 1);
+}
+
+.totalActivity .pending {
+  color: rgba(254, 165, 1, 1);
+}

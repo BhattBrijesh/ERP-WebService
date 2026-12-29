@@ -1,0 +1,55 @@
+.opsRowContainer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  width: 100%;
+  min-height: 80px;
+  border-radius: 12px;
+  padding: 16px;
+  background-color: #fff;
+  box-shadow: 0px 2px 6px 0px rgba(0, 0, 0, 0.0118);
+}
+
+.opsRowImgContainer {
+  width: 48px;
+  height: 48px;
+  flex-shrink: 0;
+  border-radius: 8px;
+  background-color: rgba(254, 243, 199, 1);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.opsRowContainer .opsRowContent {
+  flex: 1;
+  min-width: 0;
+}
+
+.opsRowContainer .opsRowContent h3 {
+  margin: 0 0 10px;
+  font-family: "Roboto", sans-serif;
+  font-weight: 500;
+  font-size: 14px;
+  line-height: 1.2;
+  color: rgba(100, 116, 139, 1);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.opsRowContainer .opsRowContent h2 {
+  margin: 0;
+  font-family: "Roboto", sans-serif;
+  font-weight: 700;
+  font-size: 20px;
+  line-height: 1.2;
+  color: rgba(7, 22, 62, 1);
+}
+
+.opsRowContainer .opsRowArrow {
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+}
